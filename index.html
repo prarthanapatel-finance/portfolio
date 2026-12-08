@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prarthana Patel Portfolio</title>
+<meta name="claude:search" content="A clean black-and-white personal portfolio for a financial analyst with one yellow highlight. Visitors choose what they want to learn from a grid of options: about her, the role she is looking for, how she works, skills, experience, interactive finance models, interview answers and contact details. Also known as a resume site, about-me page or choose-your-path profile.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE personal and confident, like an architect's monograph about one person
+   IDEA a monograph with a contents page: the reader chooses which chapter to open
+   PICTURE the chapter grid itself, large tiles, the open one marked in safety yellow
+   COLOUR white, black, concrete planes, safety yellow on the chosen item only; night is near-black
+   TYPE Hanken Grotesk 500 for headings, Hanken Grotesk for text
+   LAYOUT name and status across the top, chapter grid beneath, the open chapter below it; stacks on phones */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1a1a19);--ink:light-dark(#111111,#f2f2ee);--mute:light-dark(#5a5a57,#a9a9a3);--con:light-dark(#d8d8d4,#2c2c2a);--con2:light-dark(#efefeb,#232321);--rule:light-dark(#c9c9c4,#3a3a37);--y:#ffe600}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:500;line-height:1.05;letter-spacing:-.025em;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,4vw,52px)}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.mute{color:var(--mute)}
+.note{font-size:13px;color:var(--mute)}
+.fig{position:relative;min-height:340px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{paint-order:stroke;stroke:var(--con2);stroke-width:4px;font:13px "Hanken Grotesk",sans-serif;fill:var(--mute)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border:1.5px solid var(--ink);font:600 16px "Hanken Grotesk",sans-serif;background:transparent;color:var(--ink);cursor:pointer;text-decoration:none}
+.btn.solid{background:var(--ink);color:var(--bg)}
+.btn:hover{background:var(--y);border-color:var(--y);color:#111}
+:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+.ctl{display:block;font-size:15px;font-weight:600}
+.ctl span{float:right;font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;height:40px;accent-color:var(--ink);cursor:pointer}
+input[type=number]{width:100%;min-height:40px;font:500 16px "Hanken Grotesk",sans-serif;background:var(--bg);color:var(--ink);border:1px solid var(--rule);padding:4px 8px;text-align:right}
+.panel{background:var(--con2);padding:clamp(16px,2.4vw,28px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:9;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav .wrap{display:flex;align-items:center;gap:12px;padding:8px max(5vw,16px)}
+nav b{font-weight:600;margin-right:auto}
+</style>
+<nav><div class="wrap"><b>Prarthana Patel</b><a class="btn solid" href="#contact" data-go="contact">Get in touch</a></div></nav>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px 60px;align-items:end;padding-top:clamp(36px,6vw,90px)}
+.hero h1{font-size:clamp(52px,8.5vw,120px);letter-spacing:-.045em;font-weight:500}
+.hi{font-size:clamp(19px,2vw,23px);margin:18px 0 0;max-width:40ch}
+.now{border-top:2px solid var(--ink);padding-top:14px}
+.badge{display:inline-flex;align-items:center;gap:8px;background:var(--y);color:#111;font-weight:600;font-size:15px;padding:6px 12px}
+.badge::before{content:"";width:9px;height:9px;border-radius:50%;background:#111;animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.25}}
+.now dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 18px;margin:16px 0 0;font-size:16px}
+.now dt{color:var(--mute)}
+.now dd{margin:0;font-weight:500}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band"><div class="wrap hero">
+<div><h1>Hi, I'm Prarthana.</h1><p class="hi">A financial analyst who likes the moment a messy number finally makes sense. I build forecasts, explain variances and automate the reporting in between.</p></div>
+<div class="now"><span class="badge">Open to new roles</span>
+<dl><dt>Looking for</dt><dd>Financial Analyst and FP&amp;A roles</dd><dt>Where</dt><dd>Phoenix metro, or relocation</dd><dt>Experience</dt><dd>4+ years, India and the US</dd><dt>Based in</dt><dd>Tempe, Arizona</dd></dl></div>
+</div></header>
+
+<style>
+.choose{background:var(--con)}
+.choose h2{font-size:clamp(26px,3vw,38px)}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;margin-top:20px;background:var(--rule);border:2px solid var(--rule)}
+.tile{all:unset;box-sizing:border-box;display:flex;flex-direction:column;justify-content:space-between;gap:18px;min-height:150px;padding:18px;background:var(--bg);cursor:pointer;transition:background .2s}
+.tile:hover{background:var(--con2)}
+.tile:focus-visible{outline:3px solid var(--y);outline-offset:-3px}
+.tile b{font-size:clamp(20px,2vw,25px);font-weight:500;letter-spacing:-.02em;line-height:1.1}
+.tile span{font-size:15px;color:var(--mute)}
+.tile svg{width:30px;height:30px;stroke:currentColor;fill:none;stroke-width:1.6}
+.tile[aria-pressed=true]{background:var(--y);color:#111}
+.tile[aria-pressed=true] span{color:#333}
+@media(max-width:900px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.tile{min-height:120px}}
+</style>
+<section class="band choose" aria-labelledby="ch"><div class="wrap">
+<h2 id="ch">What would you like to know about me?</h2>
+<div class="tiles" id="tiles"></div>
+</div></section>
+
+<style>
+.view{min-height:60vh}
+.pane{display:none}.pane.on{display:block;animation:rise .35s ease}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}}
+.pane>h2{margin-bottom:8px}
+.lede{font-size:19px;color:var(--mute);max-width:62ch;margin:8px 0 0}
+.g2{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px 48px;margin-top:28px;align-items:start}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;background:var(--rule);border:2px solid var(--rule)}
+.facts div{background:var(--bg);padding:16px}
+.facts b{display:block;font-size:clamp(26px,3vw,36px);font-weight:500;letter-spacing:-.03em;white-space:nowrap}
+.facts span{font-size:14px;color:var(--mute)}
+.story p{margin:0 0 14px;font-size:18px;max-width:60ch}
+.list{list-style:none;padding:0;margin:0;border-top:2px solid var(--ink)}
+.list li{display:grid;grid-template-columns:9em minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--rule)}
+.list li span{color:var(--mute)}
+.chipz{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chipz span{background:var(--bg);border:1px solid var(--rule);padding:6px 12px;font-size:15px}
+.big{font-size:clamp(28px,3.6vw,46px);line-height:1.1;letter-spacing:-.03em;font-weight:500;max-width:24ch;margin-top:20px}
+.big mark{background:var(--y);color:#111;padding:0 .12em}
+.walk{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin-top:40px;padding-top:18px;border-top:1px solid var(--rule)}
+@media(max-width:800px){.g2{grid-template-columns:minmax(0,1fr)}.list li{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+<main class="band view" id="view"><div class="wrap">
+
+<section class="pane" id="p-about" aria-labelledby="h-about">
+<h2 id="h-about">A little about me</h2>
+<div class="g2">
+<div class="story">
+<p>I started my career at Accenture in India, analysing corporate bonds and fixed income portfolios. That's where I learned to love the detail: why a yield moved, why a forecast missed, what a number is really saying.</p>
+<p>I moved into FP&amp;A, owning budgets and forecasts, then came to Arizona for a master's in Information Technology at ASU. It sharpened the data side of my work: Python, SQL and Snowflake are now part of how I do finance, not separate from it.</p>
+<p>Today I work in FP&amp;A and investment analytics at State Street, building the models and the automation behind leadership reporting.</p>
+<p class="mute">Outside work I still run numbers for fun. I've compared take-home pay and five-year savings across Arizona, Texas, California and Washington, and I enjoy spatial analysis in ArcGIS Pro.</p>
+</div>
+<div class="facts">
+<div><b>4+ years</b><span>in finance and analytics</span></div>
+<div><b>2 countries</b><span>India and the United States</span></div>
+<div><b>M.S. IT</b><span>Arizona State University, 2026</span></div>
+<div><b>Tempe</b><span>Arizona, open to relocation</span></div>
+</div>
+</div>
+</section>
+
+<section class="pane" id="p-looking" aria-labelledby="h-looking">
+<h2 id="h-looking">What I'm looking for</h2>
+<p class="big">A <mark>Financial Analyst or FP&amp;A</mark> role where I can own a forecast end to end and make the reporting behind it faster.</p>
+<div class="g2">
+<ul class="list">
+<li><span>Roles</span><b>Financial Analyst, FP&amp;A Analyst, Investment or Portfolio Analyst</b></li>
+<li><span>Location</span><b>Phoenix metro, or open to relocation</b></li>
+<li><span>Type</span><b>Full-time</b></li>
+<li><span>Team</span><b>Finance teams that work closely with data, where analysts talk directly to decision makers</b></li>
+</ul>
+<div class="panel"><h3 style="font-size:22px">What I'd love to work on</h3>
+<div class="chipz"><span>Rolling forecasts</span><span>Budgeting and AOP</span><span>Variance analysis</span><span>Portfolio and investment analytics</span><span>Automating reporting</span><span>Leadership dashboards</span></div>
+<h3 style="font-size:22px;margin-top:22px">What I bring on day one</h3>
+<div class="chipz"><span>Forecasting models</span><span>Python and SQL</span><span>Power BI</span><span>Snowflake</span><span>Aladdin and Bloomberg</span></div></div>
+</div>
+</section>
+
+<section class="pane" id="p-style" aria-labelledby="h-style">
+<h2 id="h-style">How I work</h2>
+<p class="lede">Five habits, and what a month looks like with me on the team.</p>
+<style>
+.rules{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2px;background:var(--rule);border:2px solid var(--rule);margin-top:26px}
+.rules div{background:var(--bg);padding:18px 16px}
+.rules b{display:block;font-size:20px;font-weight:500;letter-spacing:-.02em;line-height:1.15}
+.rules span{display:block;margin-top:8px;font-size:15px;color:var(--mute)}
+.day{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px 36px;align-items:center;margin-top:18px}
+.wd{font:500 clamp(72px,10vw,128px)/.9 "Hanken Grotesk",sans-serif;letter-spacing:-.05em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.wd small{display:block;font-size:14px;letter-spacing:0;color:var(--mute);margin-top:8px}
+.dayt h3{font-size:clamp(24px,2.6vw,32px)}
+.dayt p{margin:8px 0 0;color:var(--mute)}
+.pips{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px;margin-top:14px}
+.pips i{height:10px;background:var(--con);transition:background .3s}
+.pips i.on{background:var(--ink)}.pips i.cur{background:var(--y)}
+@media(max-width:900px){.rules{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.rules{grid-template-columns:minmax(0,1fr)}.day{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="rules">
+<div><b>Tie it out first</b><span>No story until the number matches the source.</span></div>
+<div><b>Drivers, not totals</b><span>Price, volume, mix, rates, timing.</span></div>
+<div><b>Every variance has an owner</b><span>Someone who can act on it.</span></div>
+<div><b>Automate the second time</b><span>Repeat work becomes a script.</span></div>
+<div><b>One page for leaders</b><span>Decision first, detail behind it.</span></div>
+</div>
+<div class="panel" style="margin-top:28px">
+<div class="day"><div class="wd" id="wdn"></div><div class="dayt"><h3 id="wdh"></h3><p id="wdp"></p></div></div>
+<div class="pips" id="pips"></div>
+<label class="ctl" for="wds" style="margin-top:14px">Drag through my monthly cycle</label><input id="wds" type="range" min="1" max="8" step="1" value="1">
+</div>
+</section>
+
+<section class="pane" id="p-skills" aria-labelledby="h-skills">
+<h2 id="h-skills">My skills</h2>
+<p class="lede">Tap one to see how I've used it.</p>
+<style>
+.sb{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 40px;margin-top:24px;align-items:start}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{min-height:44px;padding:0 16px;border:1.5px solid var(--ink);background:var(--bg);color:var(--ink);font:500 16px "Hanken Grotesk",sans-serif;cursor:pointer}
+.chips button:hover{background:var(--con2)}
+.chips button[aria-pressed=true]{background:var(--y);border-color:var(--y);color:#111}
+.spot h3{font-size:clamp(26px,3vw,36px)}
+.spot p{margin:12px 0}
+.tag{display:inline-block;font-size:14px;padding:3px 10px;background:var(--bg);border:1px solid var(--rule);margin:0 4px 4px 0}
+@media(max-width:800px){.sb{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="sb"><div class="chips" id="chips"></div><div class="panel spot" aria-live="polite"><h3 id="skn"></h3><p id="skd"></p><div id="skw"></div></div></div>
+</section>
+
+<section class="pane" id="p-exp" aria-labelledby="h-exp">
+<h2 id="h-exp">My experience</h2>
+<style>
+.axis{display:flex;justify-content:space-between;font-size:14px;color:var(--mute);border-bottom:2px solid var(--ink);padding-bottom:4px;margin-top:26px;font-variant-numeric:tabular-nums}
+.lane{position:relative;height:46px;border-bottom:1px solid var(--rule)}
+.lane span{position:absolute;top:8px;height:30px;display:flex;align-items:center;padding:0 10px;font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden}
+.lane .w{background:var(--ink);color:var(--bg)}.lane .e{background:var(--y);color:#111}
+.lname{font-size:14px;color:var(--mute);margin:12px 0 2px}
+.jobs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:30px}
+.job{border-top:2px solid var(--ink);padding-top:14px}
+.job h3{font-size:26px}
+.job .when{font-size:15px;color:var(--mute);margin:4px 0 12px}
+.job ul{margin:0;padding-left:18px}.job li{margin-bottom:8px;font-size:16px}
+@media(max-width:900px){.jobs{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div id="tl"></div>
+<div class="jobs">
+<article class="job"><h3>State Street</h3><div class="when">Financial Analyst, FP&amp;A and Investment Analytics · Jan 2026 to present</div><ul>
+<li>Built Aladdin-based automation in Python, SQL and VBA across 2M+ instruments, cutting reporting time 30%.</li>
+<li>Own monthly and quarterly performance reviews across 120+ investment exposures.</li>
+<li>Built Power BI actual-vs-forecast dashboards and a Snowflake architecture for 90K+ instruments.</li></ul></article>
+<article class="job"><h3>Accenture</h3><div class="when">FP&amp;A Analyst · Jan 2023 to Jul 2024 · India</div><ul>
+<li>Owned budgeting and forecasting for a $12M fixed income portfolio.</li>
+<li>Built DCF, cash flow and scenario models for 50+ corporate issuers.</li>
+<li>Python forecasting pipelines cut planning turnaround 30%.</li></ul></article>
+<article class="job"><h3>Accenture</h3><div class="when">Associate Financial Analyst · May 2021 to Dec 2022 · India</div><ul>
+<li>Analysed performance and valuation across 80+ corporate bonds.</li>
+<li>Executive reviews on portfolios of $10M to $15M.</li>
+<li>VBA and Power Query automation moved monitoring from weekly to daily.</li></ul></article>
+</div>
+</section>
+
+<section class="pane" id="p-work" aria-labelledby="h-work">
+<h2 id="h-work">See my work</h2>
+<p class="lede">Three small models of things I do on the job. Pick one and play with it.</p>
+<style>
+.tabs{display:flex;flex-wrap:wrap;gap:0;margin-top:22px;border-bottom:2px solid var(--ink)}
+.tabs button{min-height:48px;padding:0 20px;border:0;background:transparent;color:var(--ink);font:500 17px "Hanken Grotesk",sans-serif;cursor:pointer;border-bottom:4px solid transparent;margin-bottom:-2px}
+.tabs button[aria-selected=true]{border-bottom-color:var(--y);background:var(--con2)}
+.mp{display:none;margin-top:22px}.mp.on{display:block}
+.wg{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px 36px;align-items:start}
+.res{font-size:clamp(44px,5vw,64px);font-weight:500;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums;white-space:nowrap}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:7px 5px;border-bottom:1px solid var(--rule);text-align:right;font-variant-numeric:tabular-nums}
+th{font-weight:600;color:var(--mute);font-size:13px}td:first-child,th:first-child{text-align:left}
+.say{margin-top:14px;padding:14px 16px;border-left:4px solid var(--y);background:var(--bg);font-size:16px}
+.grid5{display:grid;grid-template-columns:auto repeat(5,minmax(0,1fr));gap:2px;margin-top:10px}
+.grid5 div{padding:12px 4px;text-align:center;font-variant-numeric:tabular-nums;font-size:15px;white-space:nowrap}
+.grid5 .h{color:var(--mute);font-size:13px}
+.grid5 .base{outline:3px solid var(--y);outline-offset:-3px;font-weight:700}
+.rows div{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--rule);font-size:15px}
+.rows b{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button{min-height:44px;padding:0 16px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);font:600 15px "Hanken Grotesk",sans-serif;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+@media(max-width:900px){.wg{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 3px}}
+</style>
+<div class="tabs" role="tablist" id="tabs"><button role="tab" aria-selected="true" data-t="0">Revenue bridge</button><button role="tab" aria-selected="false" data-t="1">Valuation</button><button role="tab" aria-selected="false" data-t="2">Rate risk</button></div>
+<div class="mp on" data-m="0"><div class="wg">
+<div class="panel"><div class="fig" id="bfig" style="min-height:340px"><svg id="bsv" role="img" aria-label="Price volume mix revenue bridge"></svg></div><p class="note" id="bax" style="margin:6px 0 0"></p></div>
+<div><table><thead><tr><th>Tier</th><th>Price LY $K</th><th>Price TY $K</th><th>Cust. LY</th><th>Cust. TY</th></tr></thead><tbody id="btb"></tbody></table>
+<div class="say" id="bsay"></div><p class="note">Edit this year's prices and customers. Sample tiers and prices.</p></div>
+</div></div>
+<div class="mp" data-m="1"><div class="wg">
+<div class="panel"><div class="note">Enterprise value, $M · rows: WACC · columns: terminal growth</div><div class="grid5" id="g5"></div></div>
+<div><div class="note">Base case value (9% WACC, 2.5% growth)</div><div class="res" id="ev"></div><p class="mute" id="tvt" style="font-size:16px"></p>
+<div><label class="ctl" for="f1">Year 1 free cash flow <span id="f1v"></span></label><input id="f1" type="range" min="4" max="20" step="1" value="10"></div>
+<div><label class="ctl" for="fg">FCF growth, years 2 to 5 <span id="fgv"></span></label><input id="fg" type="range" min="0" max="12" step="1" value="6"></div>
+<p class="note">Illustrative company, five-year DCF with terminal value.</p></div>
+</div></div>
+<div class="mp" data-m="2"><div class="wg">
+<div class="panel"><div class="fig" id="rfig"><svg id="rsv" role="img" aria-label="Bond price-yield curve with rate shock"></svg></div></div>
+<div style="display:flex;flex-direction:column;gap:12px"><div><div class="note">Bond price change</div><div class="res" id="rbig"></div></div>
+<div class="rows" id="rrows"></div>
+<div><label class="ctl" for="rs">Rate shock <span id="rsl"></span></label><input id="rs" type="range" min="-300" max="300" step="25" value="100"></div>
+<div class="seg" id="rm"><button data-n="5" aria-pressed="false">5 yr</button><button data-n="10" aria-pressed="true">10 yr</button><button data-n="30" aria-pressed="false">30 yr</button></div>
+<p class="note">Illustrative 4.5% coupon bond at par. Dashed line: duration estimate.</p></div>
+</div></div>
+</section>
+
+<section class="pane" id="p-ask" aria-labelledby="h-ask">
+<h2 id="h-ask">Ask me anything</h2>
+<p class="lede">The questions recruiters ask most. Tap one.</p>
+<style>
+.ask{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:24px 40px;margin-top:24px;align-items:start}
+.qb{display:flex;flex-direction:column;gap:8px;align-items:stretch}
+.qb button{text-align:left;min-height:48px;padding:10px 16px;border:1.5px solid var(--ink);background:var(--bg);color:var(--ink);font:500 16px "Hanken Grotesk",sans-serif;cursor:pointer}
+.qb button:hover{background:var(--con2)}
+.qb button[aria-pressed=true]{background:var(--y);border-color:var(--y);color:#111}
+.bub{min-height:200px;font-size:clamp(19px,1.9vw,22px);line-height:1.5}
+.bub .who{display:block;font-size:14px;font-weight:600;color:var(--mute);margin-bottom:10px}
+.cur{display:inline-block;width:2px;height:1.1em;background:var(--ink);vertical-align:-3px;margin-left:2px;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+@media(max-width:800px){.ask{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="ask"><div class="qb" id="qb"></div><div class="panel bub" aria-live="polite"><span class="who">Prarthana</span><span id="ans"></span><span class="cur"></span></div></div>
+</section>
+
+<section class="pane" id="p-contact" aria-labelledby="h-contact">
+<h2 id="h-contact">Let's talk</h2>
+<p class="big">If you're hiring a <mark>financial analyst</mark>, fifteen minutes is enough to see if I fit your team.</p>
+<style>
+.cl{border-top:2px solid var(--ink);margin-top:28px;max-width:820px}
+.cl div{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;padding:14px 0;border-bottom:1px solid var(--rule)}
+.cl span{width:6em;color:var(--mute)}
+.cl strong{font-size:clamp(18px,2.2vw,24px);font-weight:500;overflow-wrap:anywhere;margin-right:auto}
+</style>
+<div class="cl">
+<div><span>Email</span><strong>prarthanap9090@gmail.com</strong><button class="btn" data-copy="prarthanap9090@gmail.com" type="button">Copy</button><a class="btn solid" href="mailto:prarthanap9090@gmail.com">Write</a></div>
+<div><span>Phone</span><strong>(928) 221-5349</strong><button class="btn" data-copy="+1 928-221-5349" type="button">Copy</button></div>
+<div><span>LinkedIn</span><strong>prarthana-patel-111b68205</strong><a class="btn" href="https://www.linkedin.com/in/prarthana-patel-111b68205/">Open</a></div>
+</div>
+</section>
+
+<div class="walk"><button class="btn" id="prev" type="button"></button><button class="btn solid" id="next" type="button"></button></div>
+</div></main>
+
+<footer class="band" style="border-top:1px solid var(--rule);padding-block:20px"><div class="wrap note">Prarthana Patel · Tempe, Arizona · Models use illustrative data</div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const sg=(v,d=1)=>(v>=0?'+':'−')+Math.abs(v).toFixed(d);
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const watch=(el,fn)=>{const o=new ResizeObserver(fn);o.observe(el);return o};
+
+/* ---------- chapters ---------- */
+const IC={
+ about:'<circle cx="15" cy="10" r="5"/><path d="M5 27c1-6 5-9 10-9s9 3 10 9"/>',
+ looking:'<circle cx="13" cy="13" r="8"/><path d="M19 19l7 7"/>',
+ style:'<path d="M5 25h20M8 25V14M15 25V8M22 25V18"/>',
+ skills:'<path d="M15 4l3 7 7 1-5 5 1 8-6-4-6 4 1-8-5-5 7-1z"/>',
+ exp:'<rect x="4" y="9" width="22" height="16"/><path d="M11 9V5h8v4"/>',
+ work:'<path d="M4 22l7-8 5 5 10-12"/><path d="M20 7h6v6"/>',
+ ask:'<path d="M5 6h20v14H13l-6 5v-5H5z"/>',
+ contact:'<rect x="4" y="7" width="22" height="16"/><path d="M4 8l11 8 11-8"/>'};
+const CH=[['about','About me','Who I am and how I got here'],['looking','What I’m looking for','The role, the team, the place'],['style','How I work','My habits and my month'],['skills','My skills','Tap one to see it used'],['exp','Experience','Five years at a glance'],['work','See my work','Models you can play with'],['ask','Interview me','Answers to common questions'],['contact','Get in touch','Email, phone, LinkedIn']];
+$('tiles').innerHTML=CH.map(c=>`<button class="tile" type="button" data-k="${c[0]}" aria-pressed="false"><svg viewBox="0 0 30 30" aria-hidden="true">${IC[c[0]]}</svg><div><b>${c[1]}</b><br><span>${c[2]}</span></div></button>`).join('');
+let cur=0;
+function show(i,scroll){
+  cur=i;const k=CH[i][0];
+  document.querySelectorAll('.tile').forEach((t,j)=>t.setAttribute('aria-pressed',j===i));
+  document.querySelectorAll('.pane').forEach(p=>p.classList.toggle('on',p.id==='p-'+k));
+  $('prev').textContent='← '+CH[(i+CH.length-1)%CH.length][1];
+  $('next').textContent=CH[(i+1)%CH.length][1]+' →';
+  if(location.hash!=='#'+k)try{history.replaceState(null,'','#'+k)}catch(e){}
+  if(scroll)$('view').scrollIntoView({behavior:RM?'auto':'smooth'});
+}
+const idx=k=>Math.max(0,CH.findIndex(c=>c[0]===k));
+document.querySelectorAll('.tile').forEach((t,i)=>t.addEventListener('click',()=>show(i,true)));
+document.querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();show(idx(a.dataset.go),true)}));
+$('prev').addEventListener('click',()=>show((cur+CH.length-1)%CH.length,true));
+$('next').addEventListener('click',()=>show((cur+1)%CH.length,true));
+addEventListener('hashchange',()=>show(idx(location.hash.slice(1)),false));
+show(idx(location.hash.slice(1)||'about'),false);
+
+/* ---------- workday scrubber ---------- */
+const WD=[['Close the books','Pull actuals from the ERP and Snowflake and start the ledger tie-out.'],['Chase the accruals','Flag gaps now so they don’t turn into variances later.'],['Flash report','The automated Power BI flash goes out against budget.'],['Find the drivers','Every material variance gets a driver: price, volume, mix, rates or timing.'],['Write the story','Commentary with an owner on each line, and what it means for the year.'],['Reforecast','Update drivers, rerun scenarios, move the full-year outlook.'],['Pressure-test','Walk the numbers with portfolio managers and FP&A partners.'],['Leadership pack','One page of findings, decisions and risks. Then it starts again.']];
+$('pips').innerHTML=WD.map(()=>'<i></i>').join('');
+function day(){const d=+$('wds').value;$('wdn').innerHTML=`Day ${d}<small>of the monthly cycle</small>`;$('wdh').textContent=WD[d-1][0];$('wdp').textContent=WD[d-1][1];[...$('pips').children].forEach((p,j)=>{p.classList.toggle('on',j<d-1);p.classList.toggle('cur',j===d-1)})}
+$('wds').addEventListener('input',day);day();
+
+/* ---------- skills ---------- */
+const SK=[['Forecasting','Rolling forecasts built from volume, price, headcount and rate drivers, updated every cycle.',['State Street','Accenture']],['Variance analysis','Budget-to-actual bridges that separate timing from structural change.',['State Street','Accenture']],['DCF and scenarios','DCF, cash flow and scenario models for 50+ corporate issuers.',['Accenture']],['Fixed income','Bond valuation, yield curves and spreads across 80+ bonds and 120+ exposures.',['State Street','Accenture']],['Python','Forecasting pipelines joining bond pricing, yield curve and macro data.',['State Street','Accenture']],['SQL and Snowflake','A planning data architecture for 90K+ instruments and SQL-driven valuation reporting.',['State Street','Accenture']],['Power BI','Actual-vs-forecast dashboards in DAX that isolate yield, spread and expense drivers.',['State Street','Accenture']],['Excel VBA','KPI and variance automation that moved leaders from weekly to daily monitoring.',['Accenture']],['Aladdin and Bloomberg','Portfolio data feeding automated budgeting, forecasting and executive dashboards.',['State Street']],['NetSuite ERP','Expense tracking and faster forecast refresh cycles.',['Accenture']],['Working with leaders','Monthly and quarterly reviews with portfolio managers and senior leadership.',['State Street']]];
+function pickSkill(i){[...$('chips').children].forEach((b,j)=>b.setAttribute('aria-pressed',j===i));const k=SK[i];$('skn').textContent=k[0];$('skd').textContent=k[1];$('skw').innerHTML=k[2].map(w=>`<span class="tag">${w}</span>`).join('')}
+$('chips').innerHTML=SK.map(k=>`<button type="button" aria-pressed="false">${k[0]}</button>`).join('');
+[...$('chips').children].forEach((b,i)=>b.addEventListener('click',()=>pickSkill(i)));pickSkill(0);
+
+/* ---------- timeline ---------- */
+const t0=2021+4/12,t1=2027,pos=(a,b)=>`left:${((a-t0)/(t1-t0)*100).toFixed(2)}%;width:${((b-a)/(t1-t0)*100).toFixed(2)}%`;
+const lanes=[['Work',[['Associate Financial Analyst, Accenture',2021+4/12,2023,'w'],['FP&A Analyst, Accenture',2023,2024+7/12,'w'],['State Street',2026,2027,'w']]],['Education',[['M.S. IT, Arizona State',2024+8/12,2026+5/12,'e']]]];
+$('tl').innerHTML='<div class="axis">'+[2021,2022,2023,2024,2025,2026].map(y=>`<span>${y}</span>`).join('')+'<span>Now</span></div>'+lanes.map(l=>`<div class="lname">${l[0]}</div><div class="lane">${l[1].map(x=>`<span class="${x[3]}" style="${pos(x[1],x[2])}" title="${x[0]}">${x[0]}</span>`).join('')}</div>`).join('');
+
+/* ---------- model tabs ---------- */
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;[...$('tabs').children].forEach(x=>x.setAttribute('aria-selected',x===b));document.querySelectorAll('.mp').forEach(m=>m.classList.toggle('on',m.dataset.m===b.dataset.t))});
+
+/* ---------- PVM bridge ---------- */
+const T=[['Enterprise',120,126,18,20],['Mid-market',40,41,60,58],['SMB',9,8.8,300,350]];
+$('btb').innerHTML=T.map((t,i)=>`<tr><td>${t[0]}</td><td>${t[1]}</td><td><input type="number" id="p${i}" value="${t[2]}" step="0.5" min="0" aria-label="${t[0]} price this year"></td><td>${t[3]}</td><td><input type="number" id="q${i}" value="${t[4]}" step="1" min="0" aria-label="${t[0]} customers this year"></td></tr>`).join('');
+let B=null;
+function pvm(){
+  const r=T.map((t,i)=>({p0:t[1],q0:t[3],p1:Math.max(0,+$('p'+i).value||0),q1:Math.max(0,+$('q'+i).value||0),n:t[0]}));
+  const R0=r.reduce((a,x)=>a+x.p0*x.q0,0)/1000,R1=r.reduce((a,x)=>a+x.p1*x.q1,0)/1000,Q0=r.reduce((a,x)=>a+x.q0,0),Q1=r.reduce((a,x)=>a+x.q1,0);
+  const price=r.reduce((a,x)=>a+(x.p1-x.p0)*x.q1,0)/1000,vol=(Q1-Q0)*(R0/Q0),mix=r.reduce((a,x)=>a+x.q1*x.p0,0)/1000-R0-vol;
+  B=[['Last year',R0,1],['Price',price,0],['Volume',vol,0],['Mix',mix,0],['This year',R1,1]];
+  const top=r.slice().sort((a,b)=>(b.q1-b.q0)-(a.q1-a.q0))[0];
+  $('bsay').innerHTML=`<strong>What I'd tell leadership:</strong> revenue moved ${sg((R1/R0-1)*100)}%. `+(mix<0?`Mix is a drag because most new customers joined ${top.n}, the cheaper tier.`:`Mix is helping as customers move to pricier tiers.`);
+  drawB();
+}
+function drawB(){
+  const s=$('bsv'),box=$('bfig'),W=box.clientWidth,H=box.clientHeight;if(!W||!B)return;
+  const ml=W<520?38:52,mr=10,mt=24,mb=34,n=B.length,bw=(W-ml-mr)/n;let run=0;
+  const bars=B.map(([nm,v,tot])=>{let a,b;if(tot){a=0;b=v;run=v}else{a=run;b=run+v;run=b}return{nm,v,tot,a,b}});
+  const mn=Math.min(...bars.map(x=>x.tot?x.b:Math.min(x.a,x.b))),mx=Math.max(...bars.map(x=>Math.max(x.a,x.b)));
+  const lo=Math.max(0,Math.floor((mn-(mx-mn)*0.6)*2)/2),hi=mx*1.04,Y=v=>mt+(hi-Math.max(v,lo))/(hi-lo)*(H-mt-mb);
+  $('bax').textContent=`$ millions. Axis starts at $${lo.toFixed(1)}M so the movements are visible.`;
+  let g='';const step=(hi-lo)>4?1:0.5;
+  for(let v=Math.ceil(lo/step)*step;v<=hi;v+=step)g+=`<line x1="${ml}" x2="${W-mr}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--rule)"/><text x="${ml-8}" y="${Y(v)+4}" text-anchor="end">${v.toFixed(1)}</text>`;
+  bars.forEach((b,i)=>{const x=ml+i*bw+bw*.18,w=bw*.64,top=Y(Math.max(b.a,b.b)),bot=b.tot?Y(lo):Y(Math.min(b.a,b.b));
+    const fill=b.tot?'var(--con)':b.v>=0?'var(--ink)':'var(--y)';
+    g+=`<rect x="${x}" y="${top}" width="${w}" height="${Math.max(2,bot-top)}" fill="${fill}" ${b.tot?'stroke="var(--ink)"':''}/>`;
+    if(i<n-1)g+=`<line x1="${x+w}" x2="${ml+(i+1)*bw+bw*.18}" y1="${Y(b.b)}" y2="${Y(b.b)}" stroke="var(--mute)" stroke-dasharray="3 3"/>`;
+    g+=`<text x="${x+w/2}" y="${top-7}" text-anchor="middle" style="fill:var(--ink);font-weight:600">${b.tot?'$'+b.v.toFixed(2):sg(b.v,2)}</text><text x="${x+w/2}" y="${H-mb+20}" text-anchor="middle">${W<520&&b.tot?b.nm.split(' ')[0]:b.nm}</text>`});
+  s.innerHTML=g;
+}
+$('btb').addEventListener('input',pvm);watch($('bfig'),drawB);pvm();
+
+/* ---------- DCF ---------- */
+const WA=[7,8,9,10,11],GR=[1.5,2,2.5,3,3.5];
+const dcf=(f1,gr,w,tg)=>{let pv=0,f=f1;for(let t=1;t<=5;t++){if(t>1)f*=1+gr;pv+=f/(1+w)**t}const tv=f*(1+tg)/(w-tg)/(1+w)**5;return{ev:pv+tv,tv}};
+function updD(){
+  const f1=+$('f1').value,gr=+$('fg').value/100;$('f1v').textContent='$'+f1+'M';$('fgv').textContent=(gr*100).toFixed(0)+'%';
+  const base=dcf(f1,gr,.09,.025);$('ev').textContent='$'+base.ev.toFixed(0)+'M';
+  $('tvt').textContent=`${(base.tv/base.ev*100).toFixed(0)}% of the value sits in the terminal year, so that's the assumption I stress-test first.`;
+  let h='<div class="h"></div>'+GR.map(x=>`<div class="h">${x}%</div>`).join('');
+  WA.forEach(w=>{h+=`<div class="h">${w}%</div>`;GR.forEach(t=>{const v=dcf(f1,gr,w/100,t/100).ev,r=v/base.ev-1,a=Math.min(1,Math.abs(r)/0.6);
+    h+=`<div class="${w===9&&t===2.5?'base':''}" style="background:color-mix(in srgb,${r>=0?'var(--ink)':'var(--con)'} ${(r>=0?a*80:20+a*80).toFixed(0)}%,var(--bg));color:${r>=0&&a>0.45?'var(--bg)':'var(--ink)'}">${v.toFixed(0)}</div>`})});
+  $('g5').innerHTML=h;
+}
+['f1','fg'].forEach(id=>$(id).addEventListener('input',updD));updD();
+
+/* ---------- rate shock ---------- */
+let N=10,shock=100;const C=4.5,Y0=0.045;
+const price=(y,n)=>{let p=0;for(let t=1;t<=n;t++)p+=C/(1+y)**t;return p+100/(1+y)**n};
+const stats=n=>{const h=1e-4,p0=price(Y0,n),pu=price(Y0+h,n),pd=price(Y0-h,n);return{p0,D:(pd-pu)/(2*h*p0),Cv:(pu+pd-2*p0)/(p0*h*h)}};
+function drawR(){
+  const s=$('rsv'),box=$('rfig'),W=box.clientWidth,H=box.clientHeight;if(!W)return;
+  const {p0,D}=stats(N),y1=Y0+shock/1e4,ml=W<520?40:52,mr=16,mt=24,mb=38,x0=.01,x1=.09;
+  const ys=[];for(let i=0;i<=80;i++)ys.push(x0+(x1-x0)*i/80);const ps=ys.map(y=>price(y,N)),tan=y=>p0*(1-D*(y-Y0));
+  const lo=Math.min(...ps,tan(Math.min(x1,Y0+.035)))*0.96,hi=Math.max(...ps)*1.02;
+  const X=y=>ml+(y-x0)/(x1-x0)*(W-ml-mr),P=v=>mt+(hi-v)/(hi-lo)*(H-mt-mb);
+  let g='';const step=hi-lo>120?40:hi-lo>50?20:10;
+  for(let v=Math.ceil(lo/step)*step;v<=hi;v+=step)g+=`<line x1="${ml}" x2="${W-mr}" y1="${P(v)}" y2="${P(v)}" stroke="var(--rule)"/><text x="${ml-8}" y="${P(v)+4}" text-anchor="end">${v}</text>`;
+  for(let v=1;v<=9;v++){if(W<520&&v%2===0)continue;g+=`<text x="${X(v/100)}" y="${H-mb+20}" text-anchor="middle">${v}%</text>`}
+  g+=`<text x="${ml}" y="${mt-10}">Price (par = 100) against yield</text>`;
+  const tl=Math.max(x0,Y0-.035),tr=Math.min(x1,Y0+.035);
+  g+=`<line x1="${X(tl)}" y1="${P(tan(tl))}" x2="${X(tr)}" y2="${P(tan(tr))}" stroke="var(--mute)" stroke-width="2" stroke-dasharray="6 5"/>`;
+  g+=`<path d="${ys.map((y,i)=>(i?'L':'M')+X(y).toFixed(1)+' '+P(ps[i]).toFixed(1)).join('')}" fill="none" stroke="var(--ink)" stroke-width="3.5"/>`;
+  const p1=price(y1,N),t1=tan(y1);
+  if(shock){g+=`<line x1="${X(y1)}" x2="${X(y1)}" y1="${P(Math.max(p1,t1))}" y2="${P(Math.min(p1,t1))}" stroke="var(--y)" stroke-width="7"/><circle cx="${X(y1)}" cy="${P(t1)}" r="5" fill="var(--con2)" stroke="var(--mute)" stroke-width="2.5"/><circle cx="${X(y1)}" cy="${P(p1)}" r="8" fill="var(--y)" stroke="var(--ink)" stroke-width="2"/>`;
+    const rt=X(y1)<W*.6;g+=`<text x="${X(y1)+(rt?14:-14)}" y="${P(p1)+(shock>0?22:-12)}" text-anchor="${rt?'start':'end'}" style="fill:var(--ink);font-weight:600">After shock ${p1.toFixed(1)}</text>`}
+  g+=`<circle cx="${X(Y0)}" cy="${P(p0)}" r="6" fill="var(--ink)"/><text x="${X(Y0)+10}" y="${P(p0)-10}" style="fill:var(--ink)">Today 100</text>`;
+  s.innerHTML=g;
+}
+function updR(){
+  const {p0,D,Cv}=stats(N),dy=shock/1e4,ex=(price(Y0+dy,N)-p0)/p0*100,de=-D*dy*100,dc=(-D*dy+.5*Cv*dy*dy)*100;
+  $('rbig').textContent=sg(ex,2)+'%';$('rsl').textContent=(shock>0?'+':shock<0?'−':'')+Math.abs(shock)+' bp';
+  $('rrows').innerHTML=[['Modified duration',D.toFixed(2)+' yrs'],['Convexity',Cv.toFixed(1)],['Duration-only estimate',sg(de,2)+'%'],['With convexity',sg(dc,2)+'%']].map(r=>`<div><span>${r[0]}</span><b>${r[1]}</b></div>`).join('');
+  drawR();
+}
+$('rs').addEventListener('input',e=>{shock=+e.target.value;updR()});
+$('rm').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;N=+b.dataset.n;[...$('rm').children].forEach(x=>x.setAttribute('aria-pressed',x===b));updR()});
+watch($('rfig'),drawR);updR();
+
+/* ---------- interview ---------- */
+const QA=[
+ ['Tell me about yourself.','I’m a financial analyst with 4+ years in FP&A and fixed income analytics. I started at Accenture in India, did my master’s in IT at Arizona State, and now work in FP&A and investment analytics at State Street. What ties it together is that I build the forecast and the automation behind it.'],
+ ['Walk me through a variance.','First I tie the number back to source, because many variances are really data gaps. Then I split it into price, volume, mix and timing, size the full-year impact, and hand it to an owner with options already modelled.'],
+ ['What are you proudest of?','At State Street I built Aladdin-based automation in Python, SQL and VBA across 2M+ instruments. It cut reporting time by 30%, so the team spent the cycle on analysis instead of assembling numbers.'],
+ ['How do you forecast when markets move?','I plan in ranges. For a $12M fixed income portfolio I modelled interest income under different rate and reinvestment scenarios, so leaders saw the base case and what could move it.'],
+ ['What are you looking for next?','A Financial Analyst or FP&A role in the Phoenix area where I can own a forecast end to end, work close to the people making decisions, and keep making the reporting faster.']];
+let ty=null;
+function ask(i){[...$('qb').children].forEach((b,j)=>b.setAttribute('aria-pressed',j===i));clearInterval(ty);const t=QA[i][1],el=$('ans');
+  if(RM){el.textContent=t;return}let n=0;el.textContent='';ty=setInterval(()=>{n+=2;el.textContent=t.slice(0,n);if(n>=t.length)clearInterval(ty)},16)}
+$('qb').innerHTML=QA.map(q=>`<button type="button" aria-pressed="false">${q[0]}</button>`).join('');
+[...$('qb').children].forEach((b,i)=>b.addEventListener('click',()=>ask(i)));ask(0);
+
+/* ---------- copy ---------- */
+document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='Copied'}catch(e){b.textContent='Select to copy'}setTimeout(()=>b.textContent='Copy',2000)}));
+}
+</script>
+</body>
+</html>
